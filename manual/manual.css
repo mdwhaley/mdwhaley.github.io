@@ -69,3 +69,7 @@
 /* iPad portrait shots sit between a phone and a Mac window */
 .shot-tablet { flex: 0 1 340px; max-width: 340px; }
 @media (max-width: 640px) { .shot-tablet { flex: 1 1 100%; max-width: 100%; } }
+
+/* Drawn diagrams: inline SVG in the site's colours; scrolls sideways on a phone instead of shrinking */
+.diagram { margin: 8px 0 24px; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--border); border-radius: var(--radius); }
+.diagram svg { display: block; width: 100%; min-width: 600px; max-width: 760px; height: auto; font-family: inherit; }
